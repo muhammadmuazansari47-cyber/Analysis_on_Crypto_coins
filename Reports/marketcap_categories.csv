@@ -1,0 +1,4 @@
+marketcap_category,num_coins,avg_daily_return,avg_volatility,avg_volume
+Small Cap,21,0.3412,7.139,48844720.8479
+Mid Cap,23,0.4252,7.5655,1835787420.1644
+Large Cap,19,0.616,7.1003,13618783429.7282
